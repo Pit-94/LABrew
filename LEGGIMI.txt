@@ -1,0 +1,13 @@
+LABREW - app installabile (PWA)
+
+Contenuto: index.html, manifest.webmanifest, sw.js, icone, cartella vendor.
+Va messa online su un sito statico con indirizzo https (per esempio GitHub Pages,
+Netlify, Cloudflare Pages), tenendo tutti i file nella stessa cartella.
+
+Dopo la pubblicazione, apri l'indirizzo dal telefono o dal tablet:
+- Android (Chrome): menu a tre puntini, "Installa app" o "Aggiungi a schermata Home".
+- iPad/iPhone (Safari): tasto Condividi, "Aggiungi alla schermata Home".
+
+I dati (ricette, diario, dispensa) restano salvati sul dispositivo, in locale.
+Su iPad installa l'app PRIMA di creare le ricette: l'app della schermata Home
+ha una memoria separata da quella di Safari.
